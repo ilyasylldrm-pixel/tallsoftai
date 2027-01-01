@@ -1,0 +1,9 @@
+{
+  "install": "sed -i '/case \\$- in/,/esac/d' ~/.bashrc 2>/dev/null || true; export BUN_INSTALL=\"$HOME/.bun\"; export PATH=\"$BUN_INSTALL/bin:$PATH\"; IFS=. read -r bun_maj bun_min _ <<< \"$(bun --version 2>/dev/null || echo 0.0)\"; bun_min=\"${bun_min%%[^0-9]*}\"; if [ \"${bun_maj:-0}\" -lt 1 ] || { [ \"${bun_maj:-0}\" -eq 1 ] && [ \"${bun_min:-0}\" -lt 3 ]; }; then curl -fsSL https://bun.sh/install | bash; fi; grep -qxF 'export BUN_INSTALL=\"$HOME/.bun\"' ~/.bashrc || echo 'export BUN_INSTALL=\"$HOME/.bun\"' >> ~/.bashrc; grep -qxF 'export PATH=\"$HOME/.bun/bin:$PATH\"' ~/.bashrc || echo 'export PATH=\"$HOME/.bun/bin:$PATH\"' >> ~/.bashrc; bun install --frozen-lockfile && npm --prefix angular install --no-package-lock --no-audit --no-fund",
+  "terminals": [
+    {
+      "name": "dev-server",
+      "command": "npm run dev"
+    }
+  ]
+}
