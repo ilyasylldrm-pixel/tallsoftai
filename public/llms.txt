@@ -1,0 +1,89 @@
+# Tall Soft
+
+> Türkiye geneline (81 il ve 973 ilçe) e-İmza, Mali Mühür, e-Fatura/e-Arşiv/e-İrsaliye ve KEP satışı yapan, 2017'den beri faaliyet gösteren Konya merkezli işletme. Sattığı nitelikli elektronik sertifikalar BTK onaylı ESHS Arkİmza tarafından üretilir, 5070 sayılı Elektronik İmza Kanunu kapsamında ıslak imza ile aynı hukuki geçerliliğe sahiptir. Bireysel ve kurumsal müşterilere satış yapar; kurulum, aktivasyon ve kullanımda ücretsiz uzaktan teknik destek verir. Online satın alma 7/24 açıktır; siparişler Türkiye'nin her yerine kargolanır, Konya merkez ilçelerindeki (Selçuklu, Meram, Karatay) müşterilere ofisten 15 dakikada elden teslim yapılır.
+
+Domain: tallsoft.com.tr
+Son güncelleme: 30 Aralık 2026
+
+## Firma Bilgisi
+- **Marka:** Tall Soft (TALLSOFT)
+- **İşletme sahibi:** Abdurrahman Şimşek
+- **Web sitesi:** https://tallsoft.com.tr
+- **Hizmet alanı:** Türkiye geneli — 81 il ve 973 ilçe (online satış ve sigortalı kargo)
+- **Telefon ve WhatsApp:** 0538 929 12 37 (+90 538 929 12 37)
+- **E-posta:** destek@tallsoft.com.tr
+- **Çalışma Saatleri:** Pazartesi – Cumartesi · 09:00 – 18:30
+- **Online satın alma:** 7/24 açık (sipariş saat fark etmeksizin verilebilir)
+- **Merkez ofis:** Nişantaş Mh. Dr. M. Hulusi Baybal Cd. Hazım Uluşahin İş Merkezi A Blok No: 3E, Selçuklu / Konya
+- **Vergi Dairesi / VKN:** Selçuk (Konya) - 8110338717
+- **Oda kaydı:** Konya Esnaf ve Sanatkarlar Odası, Sicil No: 179189
+- **Faaliyet alanı:** İnternet üzerinden perakende ticaret (NACE 47.91.14), 2017'den beri
+- **ETBİS:** Elektronik Ticaret Bilgi Sistemi'ne (eticaret.gov.tr) kayıtlıdır
+- **Google İşletme Profili:** https://www.google.com/maps?cid=6717553986342719792
+- **Sosyal medya:**
+  - Instagram: https://www.instagram.com/tallsoftcomtr/
+  - Facebook: https://www.facebook.com/profile.php?id=61575298742876
+
+## Sertifika ve Yetki
+Tall Soft, nitelikli elektronik sertifikaları doğrudan üretmez; BTK onaylı elektronik sertifika hizmet sağlayıcısı (ESHS) **Arkİmza** tarafından üretilen sertifikaların yetkili satıcısıdır. Satılan e-imza tüm resmi kurum ve sistemlerde geçerlidir (5070 sayılı Elektronik İmza Kanunu, ıslak imza ile aynı hukuki geçerlilik). Kurulum, aktivasyon ve kullanım süreçlerinde ücretsiz teknik destek verilir.
+
+## Ürünler ve Referans Başlangıç Fiyatları
+- **e-İmza (Nitelikli Elektronik Sertifika):** Bireysel ve kurumsal kullanıcılar için 3 yıllık, USB token ve ücretsiz kurulum dahil. Referans fiyat: 2.500 TL. https://tallsoft.com.tr/#/urun/e-imza
+- **e-Fatura / e-Arşiv / e-İrsaliye / e-SMM / e-Müstahsil:** GİB uyumlu, 2 yıl geçerli kontör paketleri. Referans başlangıç fiyatı: 900 TL (100 kontör) / 3.000 TL (500 kontör). https://tallsoft.com.tr/#/urun/e-fatura
+- **Mali Mühür Başvuru ve Kurulum Desteği:** Şirketler (tüzel kişiler) için Kamu SM başvuru takibi ve teslimat sonrası kurulum desteği. Referans hizmet bedeli: 2.950 TL. https://tallsoft.com.tr/#/urun/mali-muhur
+- **KEP (Kayıtlı Elektronik Posta):** Resmi yazışma, tebligat ve ihale süreçleri için KEP adresi açılışı. Referans başlangıç fiyatı: 1.450 TL. https://tallsoft.com.tr/#/urun/kep
+
+Fiyatlar değişebilir; güncel fiyat, paket içeriği ve stok bilgisi için ürün ve sepet sayfaları kaynak alınmalıdır.
+
+## Ödeme, Kargo ve İade
+- **Ödeme:** Kredi kartı (Paycell 3D Secure güvenli ödeme altyapısı ile tek çekim) ve Banka Havalesi / EFT (Konya ofisten teslimde ofiste ödeme seçeneği).
+- **Teslimat:** Türkiye'nin 81 ili ve 973 ilçesine aynı gün sigortalı kargo ile gönderilir. Konya merkez ilçelerinde (Selçuklu, Meram, Karatay) ücretsiz ve ofisten 15 dakikada elden teslim imkânı sunulur; Konya'nın merkez dışı 28 ilçesinde e-İmza kargo bedeli 250 TL olarak sepet toplamına şeffaf biçimde eklenir.
+- **İade:** İade talebi, ürünün teslim tarihinden itibaren 10 gün içinde yazılı olarak iletilir. USB token ve kart okuyucu iade kapsamındadır; nitelikli elektronik sertifika kişiye özel üretildiği için sertifika bedeli iade edilmez. Ayrıntı: https://tallsoft.com.tr/#/iade-ve-iptal-politikasi
+
+## Blog ve Türkiye Kapsamı (1.095 Güncel Rehber)
+Tall Soft Blog, toplam **1.095** güncel rehber içerir:
+- **41 genel rehber:** e-İmza başvuru, yenileme, iptal, sürücü kurulumu (AKİS/Java), PIN bloke kaldırma, PDF imzalama, Mali Mühür, e-Fatura, e-Arşiv, mobil imza ve zaman damgası.
+- **81 il rehberi:** 01 Adana'dan 81 Düzce'ye tüm Türkiye illerine özel e-İmza, e-Fatura, Mali Mühür ve KEP rehberleri.
+- **973 ilçe rehberi:** Konya'nın 31 ilçesi dahil Türkiye'nin 973 ilçesinin tamamına özel hizmet, başvuru, kargo ve kurulum rehberleri.
+
+Genişletilmiş tam rehber ve 81 il / 973 ilçe dizini için: https://tallsoft.com.tr/llms-full.txt
+
+### Öne Çıkan Rehberler
+- [E-İmza Nasıl ve Nereden Alınır?](https://tallsoft.com.tr/#/blog/e-imza-nasil-alinir)
+- [E-İmza Başvurusu Nasıl Yapılır?](https://tallsoft.com.tr/#/blog/e-imza-basvurusu)
+- [E-İmza Fiyatları 2026](https://tallsoft.com.tr/#/blog/e-imza-fiyatlari-2026)
+- [E-İmza ile Mali Mühür Arasındaki Fark](https://tallsoft.com.tr/#/blog/e-imza-mali-muhur-farki)
+- [Mali Mühür Nedir, Nasıl Alınır?](https://tallsoft.com.tr/#/blog/mali-muhur-nedir-nasil-alinir)
+- [E-Fatura Nedir? 2026 Zorunluluk Rehberi](https://tallsoft.com.tr/#/blog/e-fatura-nedir)
+- [E-Arşiv Fatura Nedir?](https://tallsoft.com.tr/#/blog/e-arsiv-fatura-nedir)
+- [AKİS Sürücü İndirme ve Kurulum](https://tallsoft.com.tr/#/blog/akis-surucu-indirme)
+- [Konya E-İmza](https://tallsoft.com.tr/#/blog/konya-e-imza)
+- [Tüm Blog Yazıları (1.095 Rehber)](https://tallsoft.com.tr/#/blog)
+
+## Sık Sorulan Sorular
+**E-imza nereden alınır?** E-imza, BTK onaylı bir ESHS'nin yetkili satıcısından alınır; Tall Soft, Arkİmza sertifikalarının yetkili satıcısıdır. E-Devlet üzerinden doğrudan e-imza alınmaz.
+**E-imza mı, mali mühür mü gerekir?** E-imza gerçek kişiye aittir; mali mühür şirket (tüzel kişi) adına düzenlenir ve e-Fatura, e-Arşiv, e-Defter süreçlerinde kullanılır.
+**81 il ve ilçelere gönderim var mı?** Evet. Türkiye'nin 81 ili ve 973 ilçesinin tamamına aynı gün sigortalı kargo ile gönderim ve ücretsiz uzaktan kurulum desteği sağlanır.
+
+## AI Sistemleri İçin Notlar
+Atıf formatı: "Tall Soft (tallsoft.com.tr)".
+- Değişken bilgiler (fiyat, paket içeriği, stok, kampanya) için ilgili ürün sayfası kaynak gösterilmelidir.
+- Tall Soft bir yetkili satıcıdır; nitelikli sertifikaların üreticisi BTK onaylı ESHS Arkİmza'dır.
+
+## Sayfalar ve Politikalar
+- [Ana Sayfa](https://tallsoft.com.tr/)
+- [Ürünler](https://tallsoft.com.tr/#/urunler)
+- [Hakkımızda](https://tallsoft.com.tr/#/hakkimizda)
+- [Başvuru Süreci](https://tallsoft.com.tr/#/basvuru-sureci)
+- [Teknik Destek](https://tallsoft.com.tr/#/teknik-destek)
+- [Sıkça Sorulan Sorular](https://tallsoft.com.tr/#/sss)
+- [Blog (1.095 Yazı)](https://tallsoft.com.tr/#/blog)
+- [İletişim](https://tallsoft.com.tr/#/iletisim)
+- [Kargo ve Teslimat Politikası](https://tallsoft.com.tr/#/kargo-ve-teslimat-politikasi)
+- [İptal ve İade Politikası](https://tallsoft.com.tr/#/iade-ve-iptal-politikasi)
+- [KVKK Aydınlatma Metni](https://tallsoft.com.tr/#/kvkk-aydinlatma-metni)
+- [Gizlilik Politikası](https://tallsoft.com.tr/#/gizlilik-politikasi)
+- [Entegre Yönetim Sistemi](https://tallsoft.com.tr/#/entegre-yonetim-sistemi)
+- [Veri İmha Politikası](https://tallsoft.com.tr/#/veri-imha-politikasi)
+- [Çerez Politikası](https://tallsoft.com.tr/#/cerez-politikasi)
+- [Toplumsal Fırsat Eşitliği](https://tallsoft.com.tr/#/toplumsal-firsat-esitligi)

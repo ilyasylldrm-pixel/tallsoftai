@@ -1,0 +1,6 @@
+{
+  "name": "Tall Soft — E-Dönüşüm ve Kurumsal Yazılım Çözümleri",
+  "description": "Konya merkezli Tall Soft ile BTK onaylı e-İmza, GİB uyumlu e-Fatura, Mali Mühür ve kurumsal dijital dönüşüm çözümlerine hızlı kurulum desteğiyle ulaşın.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,52 @@
+# robots.txt — Tall Soft (https://tallsoft.com.tr)
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /#/admin
+Disallow: /operasyon
+Disallow: /#/operasyon
+Disallow: /api/
+
+# Arama ve Yapay Zeka (AI Search / GEO) Botları
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://tallsoft.com.tr/sitemap.xml
+# AI İçerik Özeti: https://tallsoft.com.tr/llms.txt
+# Genişletilmiş AI Rehberi (81 İl & 973 İlçe): https://tallsoft.com.tr/llms-full.txt

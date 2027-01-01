@@ -1,2 +1,0 @@
-# tallsoftai
-tallsoftai
